@@ -1,19 +1,15 @@
 # FakeWannaCry
-A fake and custom version of wannacry.
+Симулятор вірусу-вимагача WannaCry (безпечна демонстрація)
 
-# What operating systems does this software support?
+## Як запустити
+1. Завантажте останню версію з GitHub Actions
+2. Запустіть FakeWannaCry.exe
 
-System required:
+## Це вірус?
+Ні! Це жартівлива версія WannaCry. Ваші файли НЕ шифруються.
 
-* Windows XP or later
-* Linux (C++11 is required)
-* macOS 10.7 or later
-* maybe support FreeBSD
+## Системні вимоги
+- Windows 7 або новіше
 
-# Is it a virus?
-
-No, this is a joke wannacry, You don't have to worry that your files will be encrypted or even require you to use Bitcoin to pay the author.
-
-# How to custom the UI?
-
-This feature will be available in subsequent releases, Coming soon!
+## Автор
+poowo1101
